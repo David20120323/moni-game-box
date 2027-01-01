@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>大千世界</title>
+<title>模拟游戏盒</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -81,7 +81,7 @@ button:focus-visible{outline:2px solid var(--teal-2); outline-offset:2px}
 .seg button.on{background:var(--ink); color:#fff}
 .veil{position:absolute; inset:0; z-index:20; display:flex; align-items:center; justify-content:center; padding:24px; background:rgba(13,20,27,.58)}
 
-/* ---------- 主界面（大千门厅 · 微尘试炼） ---------- */
+/* ---------- 主界面（游戏盒门厅 · 微尘试炼） ---------- */
 #home{
   background-color:#101418;
   background-image:
@@ -1114,7 +1114,7 @@ button:focus-visible{outline:2px solid var(--teal-2); outline-offset:2px}
   <div class="home-inner">
     <header class="home-head">
       <div class="home-brand">
-        <h1 class="home-title">大千世界</h1>
+        <h1 class="home-title">模拟游戏盒</h1>
         <p class="home-tag">三场桌面小游戏，三个可以走进去的世界。先随手玩一局，再推开一扇门。</p>
       </div>
       <div class="home-head-right">
@@ -1549,7 +1549,7 @@ button:focus-visible{outline:2px solid var(--teal-2); outline-offset:2px}
 <!-- ================= 网页内统一提示弹窗 ================= -->
 <div class="wx-dialog hidden" id="wx-dialog" role="dialog" aria-modal="true" aria-labelledby="wx-dialog-title">
   <div class="wx-dialog-card" id="wx-dialog-card">
-    <div class="wx-dialog-kicker" id="wx-dialog-kicker">大千世界</div>
+    <div class="wx-dialog-kicker" id="wx-dialog-kicker">模拟游戏盒</div>
     <h3 id="wx-dialog-title"></h3>
     <div class="wx-dialog-text" id="wx-dialog-text"></div>
     <textarea class="wx-dialog-area hidden" id="wx-dialog-area" readonly></textarea>
@@ -1562,7 +1562,7 @@ button:focus-visible{outline:2px solid var(--teal-2); outline-offset:2px}
 (function(){
 'use strict';
 /* ============================================================
-   大千世界 —— 公共工具 / 界面切换 / 本地存档
+   模拟游戏盒 —— 公共工具 / 界面切换 / 本地存档
    ============================================================ */
 const $  = (s, r) => (r || document).querySelector(s);
 const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
@@ -1595,7 +1595,7 @@ function wxModal(opt){
       : (typeof current !== 'undefined' && current === 'ledger' ? 'wx-ledger' : '');
     wxDom.box.classList.toggle('wx-life', theme === 'wx-life');
     wxDom.box.classList.toggle('wx-ledger', theme === 'wx-ledger');
-    wxDom.kicker.textContent = opt.kicker || (theme === 'wx-life' ? '浮生记' : theme === 'wx-ledger' ? '家计' : '大千世界');
+    wxDom.kicker.textContent = opt.kicker || (theme === 'wx-life' ? '浮生记' : theme === 'wx-ledger' ? '家计' : '模拟游戏盒');
     wxDom.title.textContent = opt.title || '';
     wxDom.text.textContent = opt.text || '';
     wxDom.text.classList.toggle('hidden', !opt.text);
@@ -3278,7 +3278,7 @@ const homePersist = (function(){
 
 /* 首页留言条：把模拟器想法通过系统邮件客户端发到作者邮箱 */
 (function(){
-  const NOTE_SUBJECT = '大千世界 · 新的模拟器想法';
+  const NOTE_SUBJECT = '模拟游戏盒 · 新的模拟器想法';
   const NOTE_MAX = 300;
   function noteRecipient(){
     // 收件地址仅在点击发送/复制时按字符码拼出，源码里不直接出现完整邮箱
@@ -3340,7 +3340,7 @@ const homePersist = (function(){
     }
     let body = text;
     if (contact) body += '\r\n\r\n联系方式：' + contact;
-    body += '\r\n\r\n—— 来自《大千世界》留言条';
+    body += '\r\n\r\n—— 来自《模拟游戏盒》留言条';
     const NOTE_TO = noteRecipient();
     const url = 'mailto:' + NOTE_TO + '?subject=' + encodeURIComponent(NOTE_SUBJECT) + '&body=' + encodeURIComponent(body);
     const plain = '收件人：' + NOTE_TO + '\n主题：' + NOTE_SUBJECT + '\n\n' + body.replace(/\r\n/g, '\n');
@@ -6761,7 +6761,7 @@ function renderGuide(){
     '<div class="gd-card"><h4>05 · 我的人生（档案馆）</h4><ul>' +
     '<li>游玩中点「保存退出」会存档并返回浮生记主页。</li>' +
     '<li>走完的人生也会自动归档；「进行中」的可从当年接着活，「已完结」的可查看或复制故事。</li>' +
-    '<li>左上「返回主界面」可回到大千世界的其他游戏。</li></ul></div>' +
+    '<li>左上「返回主界面」可回到模拟游戏盒的其他游戏。</li></ul></div>' +
     '<div class="gd-card"><h4>06 · 随机性与剧情线</h4><ul>' +
     '<li>约 100 个随机插曲（含中国专属），按条件权重抽取且单局去重。</li>' +
     '<li>15 条 3 阶段剧情弧通向各自的隐藏结局，天赋与选择会改变走向。</li>' +
@@ -7751,8 +7751,8 @@ led.leave = function(){
 })();
 
 /* ============================================================
-   大千世界 · 广告位
-   已接入 AdsJumbo 横幅广告（应用：Daqian World / id=4465）。
+   模拟游戏盒 · 广告位
+   已接入 AdsJumbo 横幅广告（应用：Simulation Game Box / id=4465）。
    把 testMode 改为 true 可临时切回本地测试占位（不加载脚本、不收集数据）。
    ============================================================ */
 var WX_AD_CONFIG = window.WX_AD_CONFIG = {
