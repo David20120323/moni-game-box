@@ -12,8 +12,8 @@
 
 ## 链接
 
-- 网页版：<https://david20120323.github.io/daqian-world/>
-- 隐私政策：<https://david20120323.github.io/daqian-world/privacy.html>
+- 网页版：<https://david20120323.github.io/moni-game-box/>
+- 隐私政策：<https://david20120323.github.io/moni-game-box/privacy.html>
 
 ## 桌面版
 
